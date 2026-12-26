@@ -97,13 +97,10 @@ On met le simulateur dans la tête d'un villageois au même stade (15 joueurs, 5
  
 Sur cette partie, Caroline va plus loin que le simulateur. Son premier suspect est souvent le bon, mais il ne peut jamais l'affirmer : les votes permettent de soupçonner, pas de prouver. La certitude de Caroline s'appuie donc sur autre chose que ce qu'il observe, comme les discussions, les comportements, les indices ou les pouvoirs du jeu.
  
-La comparaison reste indicative : une seule partie réelle, des règles simplifiées, et des loups simulés qui se comportent comme le modèle le suppose. Le simulateur peut compléter l'intuition d'un joueur, pas la remplacer.
- 
 ## Limites
  
 - Les parties simulées suivent les hypothèses du modèle : les résultats sont optimistes par rapport à de vraies parties.
-- Les derniers tours ne concernent que les parties les plus longues.
-- Les défenses, les accusations et les votes groupés ne sont pas pris en compte.
+- Les défenses, les accusations et les votes groupés ne sont pas pris en compte alors qu'elles ont un rôle important dans le jeu TV.
  
 ## Compilation et exécution
  
